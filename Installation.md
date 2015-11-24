@@ -62,7 +62,7 @@ Installing Haiku is fairly easy with its installer, but there are more than a fe
 #!/bin/sh
 
 pkgman update
-pkgman install vim
+pkgman install git rsync vim
 ```
 
 **TODO:** put this in a branch in the repo
