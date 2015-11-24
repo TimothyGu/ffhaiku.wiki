@@ -55,3 +55,14 @@ Installing Haiku is fairly easy with its installer, but there are more than a fe
     ```
 
 15. Profit.
+
+## Initial Setup
+
+```sh
+#!/bin/sh
+
+pkgman update
+pkgman install vim
+```
+
+**TODO:** put this in a branch in the repo
